@@ -1,12 +1,9 @@
 This is a Minecraft plugin, which provides a framework to create a number of custom made effects (Enchantments/Potion-like effects).
 
 Capability of TokenEnchant is featured in SSundee's Faction Series Youtube video. (Ofc, they have loads of (over 100 new) custom enchantments programmed using TokenEnchantAPI).
-
 [![SSundee using TokenEnchant](https://img.youtube.com/vi/WGvqf0mCZbY/0.jpg)](https://www.youtube.com/watch?v=WGvqf0mCZbY)
 
-Under 18? Make sure you have your parent's permission before you buy!
-
-For Plugin Support (bug report, feature request, etc), please use this site, or Discord's plugin support channel.
+For Plugin Support (bug report, feature request, etc), please use [issues](https://github.com/TeamVK/TokenEnchant/issues), or Discord's plugin support channel.
 
 [SPOILER="IMPORTANT NOTEs"]
 NOTE: version 5.x.x contains a new option for explosive enchants.  If you specify "use_explode_event: true" under explosive enchants such as "Explosive", "Excavation", "Sphered", "Disk", and "Tile", it will not generate BlockBreakEvent for each exploded blocks result in much better performance.  However, this option might not work with other plugins like AutoSell, EZBlocks if they do not support this new BlockExplodeEvent.
