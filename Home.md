@@ -9,3 +9,4 @@ For Plugin Support (bug report, feature request, etc), please use [this](https:/
 ## [Installation](https://github.com/TeamVK/TokenEnchant/wiki/Installation)
 ## [Commands](https://github.com/TeamVK/TokenEnchant/wiki/Commands)
 ## [Permissions](https://github.com/TeamVK/TokenEnchant/wiki/Permissions)
+## [Custom Enchants](https://github.com/TeamVK/TokenEnchant/wiki/Custom-Enchantments)
