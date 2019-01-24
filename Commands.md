@@ -5,6 +5,7 @@
 ## Aliases
 * tokenenchant
 * te
+* token
 
 ## Commands
 * /te help or /te : displays a help menu
