@@ -6,4 +6,4 @@ Capability of TokenEnchant is featured in SSundee's Faction Series Youtube video
 
 For Plugin Support (bug report, feature request, etc), please use [this](https://github.com/TeamVK/TokenEnchant/issues), or [vk2gpz's Discord Server](https://discord.gg/7KyDzjP).
 
-## Installation
+## [Installation](https://github.com/TeamVK/TokenEnchant/wiki/Installation)
